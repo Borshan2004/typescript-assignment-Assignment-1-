@@ -12,6 +12,8 @@ Inheritance allows one class to reuse the properties and methods of another clas
 
 Code:
 
+```
+
 class Parent{
 
 
@@ -60,7 +62,7 @@ const teacter1 = new Teacher("hasna",35,"khulna","senior");
 
 teacter1.TimeforTution(20)
 
-
+```
 
 2.Polymorphism
 
@@ -70,6 +72,7 @@ Polymorphism means different classes can use the same method name but implement 
 
 Code:
 
+```
 class Shape{
 
     getArea=()=>{
@@ -126,6 +129,7 @@ getAFunction(s1)
 getAFunction(s2)
 getAFunction(s3)
 
+```
 
 Polymorphism reduces conditional complexity. Instead of writing large if-else or switch statements, developers can create flexible systems where objects decide their own behavior.Large-scale systems benefit from this because new features can be introduced with fewer modifications to older code.
 
@@ -136,6 +140,7 @@ Abstraction focuses on hiding unnecessary implementation details and exposing on
 
 Code:
 
+```
 abstract class MideaPlayer2{
     abstract play1():void;
     abstract pause1():void;
@@ -165,6 +170,7 @@ const lisener2 = new musicPlayer2();
 
 lisener2.stop1()
 
+```
 
 Abstraction simplifies development by separating what the system does from how it works internally.A frontend developer may use a service without knowing the details of API requests or database communication. This separation improves teamwork and keeps modules independent.
 
@@ -177,6 +183,7 @@ Encapsulation means protecting data inside a class and controlling how it is acc
 
 Code:
 
+```
 class BankAcount{
 
     public readonly userId :number;
@@ -199,7 +206,7 @@ class BankAcount{
 const borshan = new BankAcount(25,"Andrio",1520)
 
 borshan.addmoeny(30);
-
+```
 
 Encapsulation prevents accidental changes to sensitive data. Instead of exposing variables directly, developers use controlled methods to update values safely.This reduces unexpected bugs and improves security in large systems.
 
